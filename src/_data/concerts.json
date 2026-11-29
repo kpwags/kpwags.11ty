@@ -1,7 +1,7 @@
 {
 	"bands": [
 		{ "name": "The Menzingers", "count": 12 },
-		{ "name": "Dave Hause", "count": 9 },
+		{ "name": "Dave Hause", "count": 10 },
 		{ "name": "The Gaslight Anthem", "count": 5 },
 		{ "name": "Frank Turner", "count": 4 },
 		{ "name": "The Arkells", "count": 2 },
@@ -17,6 +17,7 @@
 		{ "name": "Anti-Flag", "count": 1 },
 		{ "name": "Apes of the State", "count": 1 },
 		{ "name": "Augustines", "count": 1 },
+		{ "name": "Beach Rats", "count": 1 },
 		{ "name": "Beans on Toast", "count": 1 },
 		{ "name": "Blink-182", "count": 1 },
 		{ "name": "Brendan B. Brown", "count": 1 },
@@ -53,6 +54,7 @@
 		{ "name": "The Mountain Goats", "count": 1 },
 		{ "name": "New Found Glory", "count": 1 },
 		{ "name": "One Step Closer", "count": 1 },
+		{ "name": "Outside the Box", "count": 1 },
 		{ "name": "Papa Roach", "count": 1 },
 		{ "name": "Prince Daddy", "count": 1 },
 		{ "name": "Rick Barry", "count": 1 },
@@ -74,6 +76,13 @@
 		{ "name": "Weezer", "count": 1 }
 	],
 	"events": [
+		{
+			"headliner": ["Dave Hause and the Mermaid"],
+			"openers": ["Beach Rats", "Outside the Box"],
+			"location": "The Stone Pony",
+			"city": "Asbury Park, NJ",
+			"date": "2026-11-27"
+		},
 		{
 			"headliner": ["The Menzingers"],
 			"openers": ["Five Hundred Bucks", "Mercy Union", "Hot Water Music"],
@@ -145,14 +154,14 @@
 			"date": "2025-09-16"
 		},
 		{
-			"headliner": ["Dave Hause"],
+			"headliner": ["Dave Hause and the Mermaid"],
 			"openers": ["John Gallagher Jr."],
 			"location": "118 North",
 			"city": "Wayne, PA",
 			"date": "2025-08-31"
 		},
 		{
-			"headliner": ["Dave Hause"],
+			"headliner": ["Dave Hause and the Mermaid"],
 			"openers": ["The Tisburys"],
 			"location": "Spruce Street Harbor Park",
 			"city": "Philadelphia, PA",
