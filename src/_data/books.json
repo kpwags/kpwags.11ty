@@ -30176,6 +30176,42 @@
 				}
 			],
 			"formats": []
+		},
+		{
+			"bookId": 787,
+			"title": "The Things They Carried",
+			"subTitle": "",
+			"fullTitle": "The Things They Carried",
+			"author": "Tim O'Brien",
+			"link": "https://bookshop.org/p/books/the-things-they-carried-tim-o-brien/1ef5e6fed8f26457",
+			"dateStarted": null,
+			"dateCompleted": null,
+			"rating": 0,
+			"bookNotesUrl": "",
+			"thoughts": "",
+			"coverImageUrl": "",
+			"isAtLibrary": true,
+			"isPurchased": false,
+			"currentPage": 1,
+			"pageCount": 1,
+			"progress": 100,
+			"sortOrder": 4180,
+			"status": {
+				"name": "To Read",
+				"colorCode": "#313ca2"
+			},
+			"type": {
+				"name": "Non-Fiction",
+				"colorCode": "#244c43"
+			},
+			"series": null,
+			"genres": [
+				{
+					"name": "History",
+					"colorCode": "rgb(4, 38, 142)"
+				}
+			],
+			"formats": []
 		}
 	],
 	"dnf": [
