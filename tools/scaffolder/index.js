@@ -591,36 +591,36 @@ Excerpt
 {% renderTemplate "webc" %}
 <monthly-roundup runs="0" milesran="0" walks="0" mileswalked="0" lifts="0" volumelifted="0" bikes="0" milesrode="0" gaming="true" tv="true" movies="true" music="true">
 	<ul slot="books-read">
-		<li>Finished <a href="LINK">TITLE</a> by AUTHOR</li>
-		<li>Started <a href="LINK">TITLE</a> by AUTHOR</li>
+		<li>Finished [TITLE](LINK) by AUTHOR</li>
+		<li>Started [TITLE](LINK) by AUTHOR</li>
 	</ul>
 
 	<ul slot="reading-logs">
-		<li><a href="/reading-log/105/"> (#)</a></li>
+		<li>[ (#)](/reading-log/200/)</li>
 	</ul>
 
 	<ul slot="week-notes">
-		<li><a href="/week-note/XX/">DATES (#)</a></li>
+		<li>[ (#)](/week-note/120/)</li>
 	</ul>
 
 	<ul slot="blogging">
-		<li><a href="LINK">TITLE</a></li>
+		<li>[TITLE](LINK)</li>
 	</ul>
 
 	<ul slot="gaming">
-		<li>Continued <a href="LINK">TITLE</a></li>
+		<li>Continued [TITLE](LINK)</li>
 	</ul>
 
 	<ul slot="tv">
-		<li>Continued <a href="LINK">TITLE</a></li>
+		<li>Continued [TITLE](LINK)</li>
 	</ul>
 
 	<ul slot="movies">
-		<li><a href="LINK">TITLE</a></li>
+		<li>[TITLE](LINK)</li>
 	</ul>
 
 	<ul slot="music">
-		<li></li>
+		<li>[TITLE](LINK)</li>
 	</ul>
 </monthly-roundup>
 {% endrenderTemplate %}
