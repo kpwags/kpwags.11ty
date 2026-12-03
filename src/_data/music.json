@@ -4136,6 +4136,118 @@
 		]
 	},
 	{
+		"musicAlbumId": 314,
+		"title": "The Music of Star Trek",
+		"artist": "The City Of Prague Philharmonic Orchestra",
+		"thoughts": "",
+		"coverImageUrl": "https://i.postimg.cc/YC728FdV/prague-philharmonic-orchestra-star-trek.jpg",
+		"isTopTen": false,
+		"showOnNowPage": false,
+		"datePurchased": "Tue, 01 Dec 2026 00:00:00 GMT",
+		"genres": [
+			{
+				"name": "Soundtrack",
+				"colorCode": "rgb(157, 6, 6)"
+			}
+		],
+		"formats": [
+			{
+				"name": "Digital",
+				"colorCode": "rgb(102, 59, 177)"
+			}
+		],
+		"tracks": [
+			{
+				"trackNumber": 1,
+				"title": "End Titles (From \"Star Trek: The Motion Picture\")"
+			},
+			{
+				"trackNumber": 2,
+				"title": "Klingon Attack (From \"Star Trek: The Motion Picture\")"
+			},
+			{
+				"trackNumber": 3,
+				"title": "Main Titles (From \"Star Trek II: The Wrath of Khan\")"
+			},
+			{
+				"trackNumber": 4,
+				"title": "Bird of Prey Decloaks (From \"Star Trek III: The Search for Spock\")"
+			},
+			{
+				"trackNumber": 5,
+				"title": "Main Titles (From \"Star Trek IV: The Voyage Home\")"
+			},
+			{
+				"trackNumber": 6,
+				"title": "Life's a Dream (From \"Star Trek V: The Final Frontier\")"
+			},
+			{
+				"trackNumber": 7,
+				"title": "Overture (From \"Star Trek VI: The Undiscovered Country\")"
+			},
+			{
+				"trackNumber": 8,
+				"title": "Main Titles (From \"Star Trek: Generations\")"
+			},
+			{
+				"trackNumber": 9,
+				"title": "End Titles (From \"Star Trek: First Contact\")"
+			},
+			{
+				"trackNumber": 10,
+				"title": "End Titles (From \"Star Trek: Insurrection\")"
+			},
+			{
+				"trackNumber": 11,
+				"title": "A New Ending (From \"Star Trek: Nemesis\")"
+			},
+			{
+				"trackNumber": 12,
+				"title": "Hella Bar Talk / Enterprising Young Men (From \"Star Trek\")"
+			},
+			{
+				"trackNumber": 13,
+				"title": "Star Trek"
+			},
+			{
+				"trackNumber": 14,
+				"title": "Suite (From \"Star Trek: The Menagerie\")"
+			},
+			{
+				"trackNumber": 15,
+				"title": "Star Trek: The Next Generation"
+			},
+			{
+				"trackNumber": 16,
+				"title": "Tasha's Farewell (From \"Star Trek: The Next Generation\")"
+			},
+			{
+				"trackNumber": 17,
+				"title": "Theme (From \"Star Trek: Deep Space Nine\")"
+			},
+			{
+				"trackNumber": 18,
+				"title": "He's Toast (From \"Star Trek: Deep Space Nine\")"
+			},
+			{
+				"trackNumber": 19,
+				"title": "One Last Visit (From \"Star Trek: Deep Space Nine\")"
+			},
+			{
+				"trackNumber": 20,
+				"title": "Star Trek: Voyager"
+			},
+			{
+				"trackNumber": 21,
+				"title": "Where My Heart Will Take Me (From \"Star Trek: Enterprise\")"
+			},
+			{
+				"trackNumber": 22,
+				"title": "Main Theme (From \"Star Fleet Academy\")"
+			}
+		]
+	},
+	{
 		"musicAlbumId": 29,
 		"title": "Season One, Episodes 1-6",
 		"artist": "Clear Eyes Fanzine",
