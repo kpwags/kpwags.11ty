@@ -19,3 +19,11 @@ export const getDate = (d = null) => {
 
 	return `${today.getFullYear()}-${(today.getMonth() + 1).toString().padStart(2, '0')}-${today.getDate().toString().padStart(2, '0')}T${today.getHours().toString().padStart(2, '0')}:${today.getMinutes().toString().padStart(2, '0')}:00.000Z`;
 };
+
+export const isDateBetween = (start, end, dateToCheck) => {
+	const startNumber = (new Date(start)).toTemporalInstant().epochMilliseconds;
+	const dateToCheckNumber = (new Date(dateToCheck)).toTemporalInstant().epochMilliseconds;
+	const endNumber = (new Date(end)).toTemporalInstant().epochMilliseconds;
+
+	return dateToCheckNumber >= startNumber && dateToCheckNumber <= endNumber;
+}

@@ -4,11 +4,8 @@ import os from 'node:os';
 import { config } from './config.js';
 import { Api } from './api.js';
 import { formatDate, getDate } from './../shared/date.js';
-
-const rl = readline.createInterface({
-	input: process.stdin,
-	output: process.stdout
-});
+import { generateMonthlyCheckInTemplate } from './monthly-check-in.js';	
+import { readUserInput, readUserInputInteger, readUserInputTags, readUserInputBoolean, readUserInputDate } from './input-capture.js';
 
 const outputDirectory = os.platform() === 'darwin'
 	? config.outputDirectory.mac
@@ -34,77 +31,6 @@ const writeSuccess = (text) => {
 	console.log('');
 	console.log('\x1b[32m ' + text + '\x1b[0m');
 	console.log('');
-}
-
-const readLineAsync = (prompt) => {
-	if (!prompt.endsWith(': ')) {
-		prompt = ` ${prompt}: `;1
-	}
-
-	return new Promise((resolve) => {
-		rl.question(prompt, (answer) => { // Empty prompt; customize as needed
-			resolve(answer);
-		});
-	});
-};
-
-const readLineStringDefault = async (prompt, defaultValue) => {
-	let response = await readLineAsync(` ${prompt} (${defaultValue}): `);
-
-	if (response.trim() === '') {
-		response = defaultValue;
-	}
-
-	return response;
-};
-
-const readUserInputInteger = async (prompt) => {
-	const response = await readLineAsync(prompt);
-
-	const value = parseInt(response);
-
-	if (Number.isNaN(value))
-	{
-		throw new Error('Invalid Input');
-	}
-
-	return value;
-};
-
-const readUserInputBoolean = async (prompt, defaultValue = 'no') => {
-	let response = await readLineAsync(`${prompt} (${defaultValue}): `);
-
-	if (response.trim() === '') {
-		response = defaultValue;
-	}
-
-	return response.toLowerCase() === 'yes';
-};
-
-const readUserInputDate = async (prompt, defaultValue = 'today') => {
-	const date = defaultValue === 'today' ? new Date() : new Date(defaultValue);
-
-	let response = await readLineAsync(` ${prompt} (${formatDate(date)}): `);
-
-	const dateArr = (response.trim() === '' ? formatDate(date) : response).split('-');
-
-	const hour = response.trim() === '' ? date.getHours() : 0;
-	const minute = response.trim() === '' ? date.getMinutes() : 0;
-	const second = response.trim() === '' ? date.getSeconds() : 0;
-
-	return new Date(dateArr[0], parseInt(dateArr[1]) - 1, dateArr[2], hour, minute, second);
-};
-
-const readUserInputTags = async (prompt) => {
-	const response = await readLineAsync(` ${prompt} (Separate By Commas): `);
-
-	if (response.trim() === '') {
-		return '';
-	}
-
-	return response
-		.split(',')
-		.map((i) => i.trim());
 };
 
 const buildUrlSlug = (title) => {
@@ -548,99 +474,6 @@ purchaseLinks: [
 	writeSuccess(`Book Note Scaffolded to ${outputFile}`);
 };
 
-const buildMonthlyCheckInTemplate = async () => {
-	writeHeader('Scaffolding Monthly Check-In Blog Post');
-
-	const month = await readLineAsync('Month');
-	const year = await readUserInputInteger('Year');
-
-
-	const tags = await readUserInputTags('Tags');
-
-	let blogTags = '';
-
-	for (const tag of tags) {
-		if (blogTags === '')
-		{
-			blogTags = `  - ${tag}`;
-		}
-		else
-		{
-			blogTags = `${blogTags}
-  - ${tag}`;
-		}
-	}
-
-	const urlSlug = `${month.toLowerCase()}-${year}-check-in`;
-
-	const scaffoldedTemplate = `---
-title: "${month} ${year} Check-In"
-description: "Looking back at my ${month} ${year}"
-date: '${getDate()}'
-permalink: /posts/${new Date().getFullYear()}/${urlSlug}/index.html
-rss_only: false
-pinned: false
-spoilers: false
-tags:
-  - Monthly Check-In
-${blogTags}
----
-Excerpt
-<!-- excerpt -->
-
-{% renderTemplate "webc" %}
-<monthly-roundup runs="0" milesran="0" walks="0" mileswalked="0" lifts="0" volumelifted="0" bikes="0" milesrode="0" gaming="true" tv="true" movies="true" music="true">
-	<ul slot="books-read">
-		<li>Finished [TITLE](LINK) by AUTHOR</li>
-		<li>Started [TITLE](LINK) by AUTHOR</li>
-	</ul>
-
-	<ul slot="reading-logs">
-		<li>[ (#)](/reading-log/200/)</li>
-	</ul>
-
-	<ul slot="week-notes">
-		<li>[ (#)](/week-note/120/)</li>
-	</ul>
-
-	<ul slot="blogging">
-		<li>[TITLE](LINK)</li>
-	</ul>
-
-	<ul slot="gaming">
-		<li>Continued [TITLE](LINK)</li>
-	</ul>
-
-	<ul slot="tv">
-		<li>Continued [TITLE](LINK)</li>
-	</ul>
-
-	<ul slot="movies">
-		<li>[TITLE](LINK)</li>
-	</ul>
-
-	<ul slot="music">
-		<li>[TITLE](LINK)</li>
-	</ul>
-</monthly-roundup>
-{% endrenderTemplate %}
-`;
-
-	const outputFolder = `${outputDirectory}/${config.outputFolders.blog}/${new Date().getFullYear()}`;
-	const outputFile =  `${outputFolder}/${getFilenamePrefix()}-${urlSlug}.md`;
-
-	if (fs.existsSync(outputFile)) {
-		throw new Error('Output file already exists.');
-	}
-
-	if (!fs.existsSync(outputFolder)) {
-		fs.mkdirSync(outputFolder);
-	}
-
-	await fs.writeFileSync(outputFile, scaffoldedTemplate, { flag: 'w+' });
-
-	writeSuccess(`Monthly Check-In Blog Post Scaffolded to ${outputFile}`);
-};
 
 const scaffold = async () => {
 	console.log('');
@@ -684,7 +517,7 @@ const scaffold = async () => {
 				break;
 
 			case 6:
-				await buildMonthlyCheckInTemplate();
+				await generateMonthlyCheckInTemplate();
 				break;
 
 			default:
@@ -694,7 +527,7 @@ const scaffold = async () => {
 	} catch (e) {
 		writeError(e.message);
 	} finally {
-		rl.close();
+		// rl.close();
 	}
 };
 
