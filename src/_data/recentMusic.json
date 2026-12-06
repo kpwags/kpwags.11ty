@@ -1,5 +1,409 @@
 [
 	{
+		"musicAlbumId": 315,
+		"title": "Hard Feelings",
+		"artist": "Future Teens",
+		"thoughts": "",
+		"coverImageUrl": "https://i.postimg.cc/MG76y17c/future-teens-hard-feelings.webp",
+		"isTopTen": false,
+		"showOnNowPage": false,
+		"datePurchased": "Fri, 04 Dec 2026 00:00:00 GMT",
+		"genres": [
+			{
+				"name": "Pop Punk",
+				"colorCode": "rgb(32, 92, 9)"
+			}
+		],
+		"formats": [
+			{
+				"name": "Digital",
+				"colorCode": "rgb(102, 59, 177)"
+			}
+		],
+		"tracks": [
+			{
+				"trackNumber": 1,
+				"title": "Sleep Schedule"
+			},
+			{
+				"trackNumber": 2,
+				"title": "What's My Sign Again"
+			},
+			{
+				"trackNumber": 3,
+				"title": "Girlfriend on a Gap Year"
+			},
+			{
+				"trackNumber": 4,
+				"title": "In Love or Whatever"
+			},
+			{
+				"trackNumber": 5,
+				"title": "Expiration Dating"
+			},
+			{
+				"trackNumber": 6,
+				"title": "Learned Behavior"
+			},
+			{
+				"trackNumber": 7,
+				"title": "Party Ethic"
+			},
+			{
+				"trackNumber": 8,
+				"title": "Kissing Chemistry"
+			},
+			{
+				"trackNumber": 9,
+				"title": "Giving Up on Crushes"
+			},
+			{
+				"trackNumber": 10,
+				"title": "DTFL"
+			},
+			{
+				"trackNumber": 11,
+				"title": "Bored and Alone"
+			},
+			{
+				"trackNumber": 12,
+				"title": "Literally Falling for You"
+			},
+			{
+				"trackNumber": 13,
+				"title": "Dreams"
+			}
+		]
+	},
+	{
+		"musicAlbumId": 316,
+		"title": "Self Help",
+		"artist": "Future Teens",
+		"thoughts": "",
+		"coverImageUrl": "https://i.postimg.cc/g0Vzv3V6/future-teens-self-help.webp",
+		"isTopTen": false,
+		"showOnNowPage": false,
+		"datePurchased": "Fri, 04 Dec 2026 00:00:00 GMT",
+		"genres": [
+			{
+				"name": "Pop Punk",
+				"colorCode": "rgb(32, 92, 9)"
+			}
+		],
+		"formats": [
+			{
+				"name": "Digital",
+				"colorCode": "rgb(102, 59, 177)"
+			}
+		],
+		"tracks": [
+			{
+				"trackNumber": 1,
+				"title": "Doorknob Confessional"
+			},
+			{
+				"trackNumber": 2,
+				"title": "Good Reason"
+			},
+			{
+				"trackNumber": 3,
+				"title": "Well Enough"
+			},
+			{
+				"trackNumber": 4,
+				"title": "Smile With Your Teeth"
+			},
+			{
+				"trackNumber": 5,
+				"title": "BYOB"
+			},
+			{
+				"trackNumber": 6,
+				"title": "Stress Dream"
+			},
+			{
+				"trackNumber": 7,
+				"title": "Team Sports"
+			},
+			{
+				"trackNumber": 8,
+				"title": "Same Difference"
+			},
+			{
+				"trackNumber": 9,
+				"title": "Real Change"
+			},
+			{
+				"trackNumber": 10,
+				"title": "Going Pains"
+			}
+		]
+	},
+	{
+		"musicAlbumId": 317,
+		"title": "No Division",
+		"artist": "Hot Water Music",
+		"thoughts": "",
+		"coverImageUrl": "https://i.postimg.cc/q7sJ82s6/hot-water-music-no-division.webp",
+		"isTopTen": false,
+		"showOnNowPage": false,
+		"datePurchased": "Fri, 04 Dec 2026 00:00:00 GMT",
+		"genres": [
+			{
+				"name": "Punk",
+				"colorCode": "rgb(191, 0, 188)"
+			}
+		],
+		"formats": [
+			{
+				"name": "Digital",
+				"colorCode": "rgb(102, 59, 177)"
+			}
+		],
+		"tracks": [
+			{
+				"trackNumber": 1,
+				"title": "Southeast First"
+			},
+			{
+				"trackNumber": 2,
+				"title": "Free Radio Gainesville"
+			},
+			{
+				"trackNumber": 3,
+				"title": "Our Own Way"
+			},
+			{
+				"trackNumber": 4,
+				"title": "It's Hard to Know"
+			},
+			{
+				"trackNumber": 5,
+				"title": "At the End of a Gun"
+			},
+			{
+				"trackNumber": 6,
+				"title": "No Division"
+			},
+			{
+				"trackNumber": 7,
+				"title": "Jet Set Ready"
+			},
+			{
+				"trackNumber": 8,
+				"title": "Rooftops"
+			},
+			{
+				"trackNumber": 9,
+				"title": "Hit and Miss"
+			},
+			{
+				"trackNumber": 10,
+				"title": "Driving Home"
+			},
+			{
+				"trackNumber": 11,
+				"title": "In Song"
+			}
+		]
+	},
+	{
+		"musicAlbumId": 318,
+		"title": "Tenderhearted Boys",
+		"artist": "Will Hoge",
+		"thoughts": "",
+		"coverImageUrl": "https://i.postimg.cc/Lst9zjtP/will-hoge-tenderhearted-boys.webp",
+		"isTopTen": false,
+		"showOnNowPage": false,
+		"datePurchased": "Fri, 04 Dec 2026 00:00:00 GMT",
+		"genres": [
+			{
+				"name": "Country",
+				"colorCode": "rgb(120, 74, 0)"
+			}
+		],
+		"formats": [
+			{
+				"name": "Digital",
+				"colorCode": "rgb(102, 59, 177)"
+			}
+		],
+		"tracks": [
+			{
+				"trackNumber": 1,
+				"title": "Deadbolt"
+			},
+			{
+				"trackNumber": 2,
+				"title": "End of the World"
+			},
+			{
+				"trackNumber": 3,
+				"title": "Some People"
+			},
+			{
+				"trackNumber": 4,
+				"title": "Accountable"
+			},
+			{
+				"trackNumber": 5,
+				"title": "I'd Be Lying"
+			},
+			{
+				"trackNumber": 6,
+				"title": "My Daddy's Eyes"
+			},
+			{
+				"trackNumber": 7,
+				"title": "You Love Me Anyway"
+			},
+			{
+				"trackNumber": 8,
+				"title": "Good While it Lasted"
+			},
+			{
+				"trackNumber": 9,
+				"title": "I Still Got It"
+			},
+			{
+				"trackNumber": 10,
+				"title": "Tenderhearted Boys"
+			}
+		]
+	},
+	{
+		"musicAlbumId": 319,
+		"title": "Before the Ghosts",
+		"artist": "Lucero",
+		"thoughts": "",
+		"coverImageUrl": "https://i.postimg.cc/J01513qb/lucero-before-the-ghosts.webp",
+		"isTopTen": false,
+		"showOnNowPage": false,
+		"datePurchased": "Fri, 04 Dec 2026 00:00:00 GMT",
+		"genres": [
+			{
+				"name": "Country",
+				"colorCode": "rgb(120, 74, 0)"
+			}
+		],
+		"formats": [
+			{
+				"name": "Digital",
+				"colorCode": "rgb(102, 59, 177)"
+			}
+		],
+		"tracks": [
+			{
+				"trackNumber": 1,
+				"title": "Piano Stem from Long Way Back Home"
+			},
+			{
+				"trackNumber": 2,
+				"title": "Among the Ghosts (Acoustic Version)"
+			},
+			{
+				"trackNumber": 3,
+				"title": "Bottom of the Sea (Demo)"
+			},
+			{
+				"trackNumber": 4,
+				"title": "Everything Has Changed (Acoustic Version)"
+			},
+			{
+				"trackNumber": 5,
+				"title": "Always Been You (Acoustic Version)"
+			},
+			{
+				"trackNumber": 6,
+				"title": "Cover Me (Acoustic Version)"
+			},
+			{
+				"trackNumber": 7,
+				"title": "To My Dearest Wife (Acoustic Version)"
+			},
+			{
+				"trackNumber": 8,
+				"title": "Long Way Back Home (Demo)"
+			},
+			{
+				"trackNumber": 9,
+				"title": "Loving (2016 Demo)"
+			},
+			{
+				"trackNumber": 10,
+				"title": "Back to the Night (Scratch Vocal Version)"
+			},
+			{
+				"trackNumber": 11,
+				"title": "For the Lonely Ones (Acoustic Version)"
+			}
+		]
+	},
+	{
+		"musicAlbumId": 320,
+		"title": "When You Found Me",
+		"artist": "Lucero",
+		"thoughts": "",
+		"coverImageUrl": "https://i.postimg.cc/Y0pzpN36/lucero-when-you-found-me.webp",
+		"isTopTen": false,
+		"showOnNowPage": false,
+		"datePurchased": "Fri, 04 Dec 2026 00:00:00 GMT",
+		"genres": [
+			{
+				"name": "Country",
+				"colorCode": "rgb(120, 74, 0)"
+			}
+		],
+		"formats": [
+			{
+				"name": "Digital",
+				"colorCode": "rgb(102, 59, 177)"
+			}
+		],
+		"tracks": [
+			{
+				"trackNumber": 1,
+				"title": "Have You Lost Your Way"
+			},
+			{
+				"trackNumber": 2,
+				"title": "Outrun the Moon"
+			},
+			{
+				"trackNumber": 3,
+				"title": "Coffin Nails"
+			},
+			{
+				"trackNumber": 4,
+				"title": "Pull Me Close Don't Let Go"
+			},
+			{
+				"trackNumber": 5,
+				"title": "Good as Gone"
+			},
+			{
+				"trackNumber": 6,
+				"title": "All My Life"
+			},
+			{
+				"trackNumber": 7,
+				"title": "The Match"
+			},
+			{
+				"trackNumber": 8,
+				"title": "Back in Ohio"
+			},
+			{
+				"trackNumber": 9,
+				"title": "A City on Fire"
+			},
+			{
+				"trackNumber": 10,
+				"title": "When You Found Me"
+			}
+		]
+	},
+	{
 		"musicAlbumId": 314,
 		"title": "The Music of Star Trek",
 		"artist": "The City Of Prague Philharmonic Orchestra",
@@ -122,15 +526,15 @@
 		"datePurchased": "Sun, 15 Nov 2026 00:00:00 GMT",
 		"genres": [
 			{
-				"name": "Pop",
-				"colorCode": "rgb(35, 96, 43)"
-			},
-			{
 				"name": "Pop Punk",
 				"colorCode": "rgb(32, 92, 9)"
 			}
 		],
 		"formats": [
+			{
+				"name": "Digital",
+				"colorCode": "rgb(102, 59, 177)"
+			},
 			{
 				"name": "Vinyl",
 				"colorCode": "#a51643"
@@ -176,86 +580,6 @@
 			{
 				"trackNumber": 10,
 				"title": "Still Life"
-			}
-		]
-	},
-	{
-		"musicAlbumId": 312,
-		"title": "Future Nausea",
-		"artist": "Spanish Love Songs",
-		"thoughts": "",
-		"coverImageUrl": "https://i.postimg.cc/50WsHSyJ/spanish-love-songs-future-nausea.jpg",
-		"isTopTen": false,
-		"showOnNowPage": true,
-		"datePurchased": "Wed, 04 Nov 2026 00:00:00 GMT",
-		"genres": [
-			{
-				"name": "Alternative",
-				"colorCode": "rgb(11, 148, 129)"
-			},
-			{
-				"name": "Punk",
-				"colorCode": "rgb(191, 0, 188)"
-			}
-		],
-		"formats": [
-			{
-				"name": "Digital",
-				"colorCode": "rgb(102, 59, 177)"
-			},
-			{
-				"name": "Vinyl",
-				"colorCode": "#a51643"
-			}
-		],
-		"tracks": [
-			{
-				"trackNumber": 1,
-				"title": "Future Nausea"
-			},
-			{
-				"trackNumber": 2,
-				"title": "Good American"
-			},
-			{
-				"trackNumber": 3,
-				"title": "Welcome to Hell"
-			},
-			{
-				"trackNumber": 4,
-				"title": "New Fears"
-			},
-			{
-				"trackNumber": 5,
-				"title": "Living Blues"
-			},
-			{
-				"trackNumber": 6,
-				"title": "Jan666"
-			},
-			{
-				"trackNumber": 7,
-				"title": "Doom Tripping"
-			},
-			{
-				"trackNumber": 8,
-				"title": "Shadowland"
-			},
-			{
-				"trackNumber": 9,
-				"title": "No Dreams"
-			},
-			{
-				"trackNumber": 10,
-				"title": "Future Nausea Pt. 2"
-			},
-			{
-				"trackNumber": 11,
-				"title": "See You on the Way Out"
-			},
-			{
-				"trackNumber": 12,
-				"title": "Until the Sun Explodes"
 			}
 		]
 	}
