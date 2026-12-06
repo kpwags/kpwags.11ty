@@ -1,4 +1,5 @@
 import readline from 'readline';
+import { formatDate } from './../shared/date.js';
 
 const readLineAsync = (rl, prompt) => {
 	return new Promise((resolve) => {
