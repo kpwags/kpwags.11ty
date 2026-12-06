@@ -1,24 +1,24 @@
 {
 	"inProgress": [
 		{
-			"bookId": 634,
-			"title": "Old Man's War",
+			"bookId": 635,
+			"title": "The Ghost Brigades",
 			"subTitle": "",
-			"fullTitle": "Old Man's War",
+			"fullTitle": "The Ghost Brigades",
 			"author": "John Scalzi",
-			"link": "https://bookshop.org/p/books/old-man-s-war-john-scalzi/8c6a917012185622",
-			"dateStarted": "2026-11-23T00:00:00.000Z",
+			"link": "https://bookshop.org/p/books/the-ghost-brigades-john-scalzi/7933eabbdf3fc015",
+			"dateStarted": "2026-12-04T00:00:00.000Z",
 			"dateCompleted": null,
 			"rating": 0,
 			"bookNotesUrl": "",
 			"thoughts": "",
-			"coverImageUrl": "https://i.postimg.cc/rsyR2WXW/scalzi-old-mans-war.jpg",
+			"coverImageUrl": "https://i.postimg.cc/tJRnGPQx/scalzi-ghost-brigades.jpg",
 			"isAtLibrary": false,
 			"isPurchased": true,
-			"currentPage": 228,
-			"pageCount": 303,
-			"progress": 75,
-			"sortOrder": 3,
+			"currentPage": 44,
+			"pageCount": 304,
+			"progress": 14,
+			"sortOrder": 4,
 			"status": {
 				"name": "Reading",
 				"colorCode": "#6a208f"
@@ -49,6 +49,50 @@
 		{
 			"year": 2026,
 			"books": [
+				{
+					"bookId": 634,
+					"title": "Old Man's War",
+					"subTitle": "",
+					"fullTitle": "Old Man's War",
+					"author": "John Scalzi",
+					"link": "https://bookshop.org/p/books/old-man-s-war-john-scalzi/8c6a917012185622",
+					"dateStarted": "2026-11-23T00:00:00.000Z",
+					"dateCompleted": "2026-12-03T00:00:00.000Z",
+					"rating": 4,
+					"bookNotesUrl": "",
+					"thoughts": "Enjoyable as I remembered. Light hearted and still a good sci fi story.",
+					"coverImageUrl": "https://i.postimg.cc/rsyR2WXW/scalzi-old-mans-war.jpg",
+					"isAtLibrary": false,
+					"isPurchased": true,
+					"currentPage": 303,
+					"pageCount": 303,
+					"progress": 100,
+					"sortOrder": 3,
+					"status": {
+						"name": "Finished",
+						"colorCode": "#0e6532"
+					},
+					"type": {
+						"name": "Fiction",
+						"colorCode": "#1d3c8c"
+					},
+					"series": {
+						"name": "Old Man's War",
+						"colorCode": "rgb(3, 93, 88)"
+					},
+					"genres": [
+						{
+							"name": "Science Fiction",
+							"colorCode": "rgb(102, 119, 2)"
+						}
+					],
+					"formats": [
+						{
+							"name": "Paperback",
+							"colorCode": "#cd6a29"
+						}
+					]
+				},
 				{
 					"bookId": 575,
 					"title": "Seveneves",
@@ -16600,50 +16644,6 @@
 		}
 	],
 	"toRead": [
-		{
-			"bookId": 635,
-			"title": "The Ghost Brigades",
-			"subTitle": "",
-			"fullTitle": "The Ghost Brigades",
-			"author": "John Scalzi",
-			"link": "https://bookshop.org/p/books/the-ghost-brigades-john-scalzi/7933eabbdf3fc015",
-			"dateStarted": null,
-			"dateCompleted": null,
-			"rating": 0,
-			"bookNotesUrl": "",
-			"thoughts": "",
-			"coverImageUrl": "https://i.postimg.cc/tJRnGPQx/scalzi-ghost-brigades.jpg",
-			"isAtLibrary": false,
-			"isPurchased": true,
-			"currentPage": 1,
-			"pageCount": 304,
-			"progress": 0,
-			"sortOrder": 4,
-			"status": {
-				"name": "To Read",
-				"colorCode": "#313ca2"
-			},
-			"type": {
-				"name": "Fiction",
-				"colorCode": "#1d3c8c"
-			},
-			"series": {
-				"name": "Old Man's War",
-				"colorCode": "rgb(3, 93, 88)"
-			},
-			"genres": [
-				{
-					"name": "Science Fiction",
-					"colorCode": "rgb(102, 119, 2)"
-				}
-			],
-			"formats": [
-				{
-					"name": "Paperback",
-					"colorCode": "#cd6a29"
-				}
-			]
-		},
 		{
 			"bookId": 636,
 			"title": "The Last Colony",
