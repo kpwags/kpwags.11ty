@@ -1,5 +1,80 @@
 [
 	{
+		"linkId": 1942,
+		"title": "Why Communities Want to Stop Flock Cameras",
+		"author": "Tech Won't Save Us",
+		"url": "https://www.techwontsave.us/episode/352_why_communities_want_to_stop_flock_cameras_w_jason_koebler",
+		"linkDate": "2026-12-06T00:00:00.000Z",
+		"category": {
+			"name": "Podcasts",
+			"colorCode": "#239f5b"
+		},
+		"type": {
+			"name": "Podcast",
+			"colorCode": "#5725a0"
+		}
+	},
+	{
+		"linkId": 1943,
+		"title": "Life After IdentityServer4: Open.IdentityServer with Andy Clymer",
+		"author": "Modern .NET Show",
+		"url": "https://dotnetcore.show/season-9/life-after-identity-server4-with-andy-clymer/",
+		"linkDate": "2026-12-06T00:00:00.000Z",
+		"category": {
+			"name": "Podcasts",
+			"colorCode": "#239f5b"
+		},
+		"type": {
+			"name": "Podcast",
+			"colorCode": "#5725a0"
+		}
+	},
+	{
+		"linkId": 1944,
+		"title": "Baseball free agency is broken. Fixing it is the key to solving MLB’s labor dispute.",
+		"author": "David Murphy",
+		"url": "https://share.inquirer.com/3XQZpK",
+		"linkDate": "2026-12-06T00:00:00.000Z",
+		"category": {
+			"name": "Sports",
+			"colorCode": "#2d5f6f"
+		},
+		"type": {
+			"name": "Link",
+			"colorCode": "#009b8f"
+		}
+	},
+	{
+		"linkId": 1945,
+		"title": "How Warren Buffett actually got rich",
+		"author": "Planet Money",
+		"url": "https://www.npr.org/2026/12/04/nx-s1-6065758/warren-buffett-geico-berkshire-hathaway",
+		"linkDate": "2026-12-05T00:00:00.000Z",
+		"category": {
+			"name": "Podcasts",
+			"colorCode": "#239f5b"
+		},
+		"type": {
+			"name": "Podcast",
+			"colorCode": "#5725a0"
+		}
+	},
+	{
+		"linkId": 1941,
+		"title": "Welcome to elite impunity, Jensen Huang",
+		"author": "Elizabeth Lopatto",
+		"url": "https://www.theverge.com/ai-artificial-intelligence/1040819/welcome-to-elite-impunity-jensen-huang",
+		"linkDate": "2026-12-03T00:00:00.000Z",
+		"category": {
+			"name": "Politics",
+			"colorCode": "#8b642f"
+		},
+		"type": {
+			"name": "Link",
+			"colorCode": "#009b8f"
+		}
+	},
+	{
 		"linkId": 1937,
 		"title": "ESPN: Fans Have No Idea What They Want From Negotiation They Have No Place Within",
 		"author": "Albert Burneko",

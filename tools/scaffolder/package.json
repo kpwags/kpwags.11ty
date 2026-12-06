@@ -1,0 +1,15 @@
+{
+  "name": "kpwags.com-scaffolder",
+  "version": "1.3.0",
+  "description": "A console tool allowing me to scaffold blog content",
+  "license": "MIT",
+  "author": "Keith Wagner",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "rss-parser": "^3.13.0"
+  }
+}

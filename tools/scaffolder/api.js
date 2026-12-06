@@ -6,15 +6,24 @@ class Api {
 			'Content-Type': 'application/json',
 		};
 
-		let url = `${config.rootUrl}/${endpoint}?`;
+		let url = '';
 
-		if (queryConfig.params) {
-			Object.keys(queryConfig.params).forEach((key) => {
-				url += `${key}=${queryConfig.params[key]}&`;
-			});
+		if (endpoint.startsWith('https'))
+		{
+			url = endpoint;
 		}
+		else
+		{
+			url = `${config.rootUrl}/${endpoint}?`;
 
-		url = url.substring(0, url.length - 1);
+			if (queryConfig.params) {
+				Object.keys(queryConfig.params).forEach((key) => {
+					url += `${key}=${queryConfig.params[key]}&`;
+				});
+			}
+
+			url = url.substring(0, url.length - 1);
+		}
 
 		return fetch(url, { method: 'GET' })
 			.then(async (response) => {
