@@ -45,6 +45,21 @@
 		}
 	},
 	{
+		"linkId": 1946,
+		"title": "The web is losing its personality",
+		"author": "Ahmad Shadeed",
+		"url": "https://ishadeed.com/article/web-personality/",
+		"linkDate": "2026-12-06T00:00:00.000Z",
+		"category": {
+			"name": "Design",
+			"colorCode": "#0b545e"
+		},
+		"type": {
+			"name": "Link",
+			"colorCode": "#009b8f"
+		}
+	},
+	{
 		"linkId": 1945,
 		"title": "How Warren Buffett actually got rich",
 		"author": "Planet Money",
