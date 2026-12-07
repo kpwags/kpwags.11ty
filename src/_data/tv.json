@@ -61,30 +61,30 @@
 			]
 		},
 		{
-			"televisionShowId": 47,
-			"title": "It’s Always Sunny in Philadelphia",
-			"imdbLink": "https://www.imdb.com/title/tt0472954/",
+			"televisionShowId": 120,
+			"title": "East of Eden",
+			"imdbLink": "https://www.imdb.com/title/tt21097264/",
 			"rating": 0,
 			"thoughts": "",
-			"coverImageUrl": "https://i.postimg.cc/yddjh04w/always-sunny.jpg",
-			"seasonEpisodeCount": 188,
-			"currentSeasonEpisode": 181,
-			"progress": 96,
-			"sortOrder": null,
+			"coverImageUrl": "https://i.postimg.cc/sX4gTJz0/east-of-eden.webp",
+			"seasonEpisodeCount": 7,
+			"currentSeasonEpisode": 2,
+			"progress": 29,
+			"sortOrder": 5,
 			"status": {
 				"name": "Watching",
 				"colorCode": "#005c78"
 			},
 			"genres": [
 				{
-					"name": "Comedy",
-					"colorCode": "#a60483"
+					"name": "Drama",
+					"colorCode": "#481180"
 				}
 			],
 			"services": [
 				{
-					"name": "Hulu",
-					"colorCode": "#1cb153"
+					"name": "Netflix",
+					"colorCode": "#c71212"
 				}
 			]
 		},
@@ -239,6 +239,34 @@
 				{
 					"name": "Paramount+",
 					"colorCode": "#037fb4"
+				}
+			]
+		},
+		{
+			"televisionShowId": 47,
+			"title": "It’s Always Sunny in Philadelphia",
+			"imdbLink": "https://www.imdb.com/title/tt0472954/",
+			"rating": 0,
+			"thoughts": "",
+			"coverImageUrl": "https://i.postimg.cc/yddjh04w/always-sunny.jpg",
+			"seasonEpisodeCount": 188,
+			"currentSeasonEpisode": 181,
+			"progress": 96,
+			"sortOrder": null,
+			"status": {
+				"name": "In Between Seasons",
+				"colorCode": "#901960"
+			},
+			"genres": [
+				{
+					"name": "Comedy",
+					"colorCode": "#a60483"
+				}
+			],
+			"services": [
+				{
+					"name": "Hulu",
+					"colorCode": "#1cb153"
 				}
 			]
 		},
