@@ -30,7 +30,7 @@ export const readInput = async (prompt) => {
 	}
 }
 
-export const readUserInput = async (prompt, defaultValue) => {
+export const readUserInput = async (prompt, defaultValue = '') => {
 	let response = defaultValue
 		? await readInput(` ${prompt} (${defaultValue}): `) 
 		: await readInput(` ${prompt}: `);
