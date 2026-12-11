@@ -1,5 +1,65 @@
 [
 	{
+		"linkId": 1949,
+		"title": "NASA’s new pictures are as important as they are beautiful",
+		"author": "The Economist",
+		"url": "https://www.economist.com/science-and-technology/2026/12/09/nasas-new-pictures-are-as-important-as-they-are-beautiful",
+		"linkDate": "2026-12-10T00:00:00.000Z",
+		"category": {
+			"name": "Space",
+			"colorCode": "#2c0d18"
+		},
+		"type": {
+			"name": "Link",
+			"colorCode": "#009b8f"
+		}
+	},
+	{
+		"linkId": 1950,
+		"title": "With the New Apple Watch, Everyone Will Record What Everyone Says, All of the Time",
+		"author": "Joseph Cox",
+		"url": "https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/",
+		"linkDate": "2026-12-10T00:00:00.000Z",
+		"category": {
+			"name": "Technology",
+			"colorCode": "#273fd2"
+		},
+		"type": {
+			"name": "Link",
+			"colorCode": "#009b8f"
+		}
+	},
+	{
+		"linkId": 1948,
+		"title": "I dread the word ‘optimize’",
+		"author": "Victoria Song",
+		"url": "https://www.theverge.com/column/1053000/optimizer-health-tech-optimazation",
+		"linkDate": "2026-12-09T00:00:00.000Z",
+		"category": {
+			"name": "Technology",
+			"colorCode": "#273fd2"
+		},
+		"type": {
+			"name": "Link",
+			"colorCode": "#009b8f"
+		}
+	},
+	{
+		"linkId": 1947,
+		"title": "NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex",
+		"author": "NASA Roman Mission Team",
+		"url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/",
+		"linkDate": "2026-12-08T00:00:00.000Z",
+		"category": {
+			"name": "Space",
+			"colorCode": "#2c0d18"
+		},
+		"type": {
+			"name": "Link",
+			"colorCode": "#009b8f"
+		}
+	},
+	{
 		"linkId": 1942,
 		"title": "Why Communities Want to Stop Flock Cameras",
 		"author": "Tech Won't Save Us",

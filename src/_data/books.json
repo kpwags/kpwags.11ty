@@ -1,6 +1,47 @@
 {
 	"inProgress": [
 		{
+			"bookId": 733,
+			"title": "Hyperscale",
+			"subTitle": "The Ambition and Excess of Big Tech's Data Empires",
+			"fullTitle": "Hyperscale: The Ambition and Excess of Big Tech's Data Empires",
+			"author": "Paris Marx",
+			"link": "https://bookshop.org/p/books/hyperscale-the-ambition-and-excess-of-big-tech-s-data-empires-paris-marx/bef8c026f7d016e2",
+			"dateStarted": "2026-12-10T00:00:00.000Z",
+			"dateCompleted": null,
+			"rating": 0,
+			"bookNotesUrl": "",
+			"thoughts": "",
+			"coverImageUrl": "https://i.postimg.cc/TYp5g3kb/paris-marx-hyperscale.webp",
+			"isAtLibrary": false,
+			"isPurchased": false,
+			"currentPage": 51,
+			"pageCount": 418,
+			"progress": 12,
+			"sortOrder": 3980,
+			"status": {
+				"name": "Reading",
+				"colorCode": "#6a208f"
+			},
+			"type": {
+				"name": "Non-Fiction",
+				"colorCode": "#244c43"
+			},
+			"series": null,
+			"genres": [
+				{
+					"name": "Technology",
+					"colorCode": "rgb(55, 78, 146)"
+				}
+			],
+			"formats": [
+				{
+					"name": "Audiobook",
+					"colorCode": "#b300b3"
+				}
+			]
+		},
+		{
 			"bookId": 635,
 			"title": "The Ghost Brigades",
 			"subTitle": "",
@@ -15,9 +56,9 @@
 			"coverImageUrl": "https://i.postimg.cc/tJRnGPQx/scalzi-ghost-brigades.jpg",
 			"isAtLibrary": false,
 			"isPurchased": true,
-			"currentPage": 44,
+			"currentPage": 128,
 			"pageCount": 304,
-			"progress": 14,
+			"progress": 42,
 			"sortOrder": 4,
 			"status": {
 				"name": "Reading",
@@ -41,6 +82,51 @@
 				{
 					"name": "Paperback",
 					"colorCode": "#cd6a29"
+				}
+			]
+		},
+		{
+			"bookId": 785,
+			"title": "The Thinking Machine",
+			"subTitle": "Jensen Huang, Nvidia, and the World's Most Coveted Microchip",
+			"fullTitle": "The Thinking Machine: Jensen Huang, Nvidia, and the World's Most Coveted Microchip",
+			"author": "Stephen Witt",
+			"link": "https://bookshop.org/p/books/the-thinking-machine-jensen-huang-nvidia-and-the-world-s-most-coveted-microchip-stephen-witt/3ba5cd43c3510415",
+			"dateStarted": "2026-12-08T00:00:00.000Z",
+			"dateCompleted": null,
+			"rating": 0,
+			"bookNotesUrl": "",
+			"thoughts": "",
+			"coverImageUrl": "https://i.postimg.cc/qqtQ8GSN/witt-thinking-machine.webp",
+			"isAtLibrary": true,
+			"isPurchased": false,
+			"currentPage": 227,
+			"pageCount": 761,
+			"progress": 30,
+			"sortOrder": 4160,
+			"status": {
+				"name": "Reading",
+				"colorCode": "#6a208f"
+			},
+			"type": {
+				"name": "Non-Fiction",
+				"colorCode": "#244c43"
+			},
+			"series": null,
+			"genres": [
+				{
+					"name": "Business & Economics",
+					"colorCode": "rgb(23, 126, 0)"
+				},
+				{
+					"name": "Technology",
+					"colorCode": "rgb(55, 78, 146)"
+				}
+			],
+			"formats": [
+				{
+					"name": "eBook",
+					"colorCode": "#2c5813"
 				}
 			]
 		}
@@ -25747,8 +25833,8 @@
 		{
 			"bookId": 513,
 			"title": "Brothers",
-			"subTitle": "John Foster Dulles, Allen Dulles, and Their Secret Worl",
-			"fullTitle": "Brothers: John Foster Dulles, Allen Dulles, and Their Secret Worl",
+			"subTitle": "John Foster Dulles, Allen Dulles, and Their Secret World War",
+			"fullTitle": "Brothers: John Foster Dulles, Allen Dulles, and Their Secret World War",
 			"author": "Stephen Kinzer",
 			"link": "https://bookshop.org/p/books/the-brothers-john-foster-dulles-allen-dulles-and-their-secret-world-war-stephen-kinzer/15557253?ean=9781250053121",
 			"dateStarted": null,
@@ -27349,42 +27435,6 @@
 				{
 					"name": "History",
 					"colorCode": "rgb(4, 38, 142)"
-				}
-			],
-			"formats": []
-		},
-		{
-			"bookId": 645,
-			"title": "How to Think Like Socrates",
-			"subTitle": "Ancient Philosophy as a Way of Life in the Modern World",
-			"fullTitle": "How to Think Like Socrates: Ancient Philosophy as a Way of Life in the Modern World",
-			"author": "Donald J. Robertson",
-			"link": "https://bookshop.org/p/books/how-to-think-like-socrates-ancient-philosophy-as-a-way-of-life-in-the-modern-world-donald-j-robertson/4bb0f6ae0feb0ce1",
-			"dateStarted": null,
-			"dateCompleted": null,
-			"rating": 0,
-			"bookNotesUrl": "",
-			"thoughts": "",
-			"coverImageUrl": "",
-			"isAtLibrary": true,
-			"isPurchased": false,
-			"currentPage": 1,
-			"pageCount": 1,
-			"progress": 100,
-			"sortOrder": 3260,
-			"status": {
-				"name": "To Read",
-				"colorCode": "#313ca2"
-			},
-			"type": {
-				"name": "Non-Fiction",
-				"colorCode": "#244c43"
-			},
-			"series": null,
-			"genres": [
-				{
-					"name": "Philosophy",
-					"colorCode": "rgb(9, 58, 78)"
 				}
 			],
 			"formats": []
@@ -29626,42 +29676,6 @@
 			"formats": []
 		},
 		{
-			"bookId": 733,
-			"title": "Hyperscale",
-			"subTitle": "The Ambition and Excess of Big Tech's Data Empires",
-			"fullTitle": "Hyperscale: The Ambition and Excess of Big Tech's Data Empires",
-			"author": "Paris Marx",
-			"link": "https://bookshop.org/p/books/hyperscale-the-ambition-and-excess-of-big-tech-s-data-empires-paris-marx/bef8c026f7d016e2",
-			"dateStarted": null,
-			"dateCompleted": null,
-			"rating": 0,
-			"bookNotesUrl": "",
-			"thoughts": "",
-			"coverImageUrl": "",
-			"isAtLibrary": false,
-			"isPurchased": false,
-			"currentPage": 1,
-			"pageCount": 1,
-			"progress": 100,
-			"sortOrder": 3980,
-			"status": {
-				"name": "To Read",
-				"colorCode": "#313ca2"
-			},
-			"type": {
-				"name": "Non-Fiction",
-				"colorCode": "#244c43"
-			},
-			"series": null,
-			"genres": [
-				{
-					"name": "Technology",
-					"colorCode": "rgb(55, 78, 146)"
-				}
-			],
-			"formats": []
-		},
-		{
 			"bookId": 736,
 			"title": "My Husband's Wife",
 			"subTitle": "",
@@ -30133,46 +30147,6 @@
 				{
 					"name": "Sports",
 					"colorCode": "rgb(0, 80, 20)"
-				}
-			],
-			"formats": []
-		},
-		{
-			"bookId": 785,
-			"title": "The Thinking Machine",
-			"subTitle": "Jensen Huang, Nvidia, and the World's Most Coveted Microchip",
-			"fullTitle": "The Thinking Machine: Jensen Huang, Nvidia, and the World's Most Coveted Microchip",
-			"author": "Stephen Witt",
-			"link": "https://bookshop.org/p/books/the-thinking-machine-jensen-huang-nvidia-and-the-world-s-most-coveted-microchip-stephen-witt/3ba5cd43c3510415",
-			"dateStarted": null,
-			"dateCompleted": null,
-			"rating": 0,
-			"bookNotesUrl": "",
-			"thoughts": "",
-			"coverImageUrl": "",
-			"isAtLibrary": true,
-			"isPurchased": false,
-			"currentPage": 1,
-			"pageCount": 1,
-			"progress": 100,
-			"sortOrder": 4160,
-			"status": {
-				"name": "To Read",
-				"colorCode": "#313ca2"
-			},
-			"type": {
-				"name": "Non-Fiction",
-				"colorCode": "#244c43"
-			},
-			"series": null,
-			"genres": [
-				{
-					"name": "Business & Economics",
-					"colorCode": "rgb(23, 126, 0)"
-				},
-				{
-					"name": "Technology",
-					"colorCode": "rgb(55, 78, 146)"
 				}
 			],
 			"formats": []
