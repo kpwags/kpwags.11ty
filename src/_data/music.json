@@ -21692,6 +21692,78 @@
 		]
 	},
 	{
+		"musicAlbumId": 321,
+		"title": "A Charlie Brown Christmas",
+		"artist": "Vince Guaraldi Trio",
+		"thoughts": "",
+		"coverImageUrl": "https://i.postimg.cc/XJRtqjhH/guaraldi-charlie-brown-christmas.webp",
+		"isTopTen": false,
+		"showOnNowPage": false,
+		"datePurchased": "Sat, 12 Dec 2026 00:00:00 GMT",
+		"genres": [
+			{
+				"name": "Soundtrack",
+				"colorCode": "rgb(157, 6, 6)"
+			}
+		],
+		"formats": [
+			{
+				"name": "Vinyl",
+				"colorCode": "#a51643"
+			}
+		],
+		"tracks": [
+			{
+				"trackNumber": 1,
+				"title": "O Tannenbaum"
+			},
+			{
+				"trackNumber": 2,
+				"title": "What Child is This"
+			},
+			{
+				"trackNumber": 3,
+				"title": "My Little Drum"
+			},
+			{
+				"trackNumber": 4,
+				"title": "Linus and Lucy"
+			},
+			{
+				"trackNumber": 5,
+				"title": "Christmas Time is Here (Instrumental)"
+			},
+			{
+				"trackNumber": 6,
+				"title": "Christmas Time is Here (Vocal)"
+			},
+			{
+				"trackNumber": 7,
+				"title": "Skating"
+			},
+			{
+				"trackNumber": 8,
+				"title": "Hark, The Herald Angels Sing"
+			},
+			{
+				"trackNumber": 9,
+				"title": "Christmas is Coming"
+			},
+			{
+				"trackNumber": 10,
+				"title": "Für Elise"
+			},
+			{
+				"trackNumber": 11,
+				"title": "The Christmas Song"
+			},
+			{
+				"trackNumber": 12,
+				"title": "Greensleeves"
+			}
+		]
+	},
+	{
 		"musicAlbumId": 214,
 		"title": "Beyond Hell / Above Heaven",
 		"artist": "Volbeat",
