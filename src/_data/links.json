@@ -1,5 +1,20 @@
 [
 	{
+		"linkId": 1951,
+		"title": "No home.",
+		"author": "Ethan Marcotte",
+		"url": "https://ethanmarcotte.com/wrote/no-home/",
+		"linkDate": "2026-12-15T00:00:00.000Z",
+		"category": {
+			"name": "Technology",
+			"colorCode": "#273fd2"
+		},
+		"type": {
+			"name": "Link",
+			"colorCode": "#009b8f"
+		}
+	},
+	{
 		"linkId": 1949,
 		"title": "NASA’s new pictures are as important as they are beautiful",
 		"author": "The Economist",
