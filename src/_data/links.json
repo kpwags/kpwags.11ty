@@ -1,5 +1,20 @@
 [
 	{
+		"linkId": 1952,
+		"title": "Internet Friends",
+		"author": "xkcd",
+		"url": "https://xkcd.com/3338/",
+		"linkDate": "2026-12-16T00:00:00.000Z",
+		"category": {
+			"name": "The Internet",
+			"colorCode": "#8b3d15"
+		},
+		"type": {
+			"name": "Link",
+			"colorCode": "#009b8f"
+		}
+	},
+	{
 		"linkId": 1951,
 		"title": "No home.",
 		"author": "Ethan Marcotte",
