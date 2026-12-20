@@ -2136,6 +2136,15 @@
 		]
 	},
 	{
+		"name": "Paris Marx",
+		"books": [
+			{
+				"title": "Hyperscale: The Ambition and Excess of Big Tech's Data Empires",
+				"link": "/bookshelf/book/733/"
+			}
+		]
+	},
+	{
 		"name": "Patrick McGee",
 		"books": [
 			{
@@ -2568,6 +2577,15 @@
 			{
 				"title": "Holly",
 				"link": "/bookshelf/book/203/"
+			}
+		]
+	},
+	{
+		"name": "Stephen Witt",
+		"books": [
+			{
+				"title": "The Thinking Machine: Jensen Huang, Nvidia, and the World's Most Coveted Microchip",
+				"link": "/bookshelf/book/785/"
 			}
 		]
 	},
