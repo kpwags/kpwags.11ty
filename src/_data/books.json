@@ -1,47 +1,6 @@
 {
 	"inProgress": [
 		{
-			"bookId": 733,
-			"title": "Hyperscale",
-			"subTitle": "The Ambition and Excess of Big Tech's Data Empires",
-			"fullTitle": "Hyperscale: The Ambition and Excess of Big Tech's Data Empires",
-			"author": "Paris Marx",
-			"link": "https://bookshop.org/p/books/hyperscale-the-ambition-and-excess-of-big-tech-s-data-empires-paris-marx/bef8c026f7d016e2",
-			"dateStarted": "2026-12-10T00:00:00.000Z",
-			"dateCompleted": null,
-			"rating": 0,
-			"bookNotesUrl": "",
-			"thoughts": "",
-			"coverImageUrl": "https://i.postimg.cc/TYp5g3kb/paris-marx-hyperscale.webp",
-			"isAtLibrary": false,
-			"isPurchased": false,
-			"currentPage": 321,
-			"pageCount": 418,
-			"progress": 77,
-			"sortOrder": 3980,
-			"status": {
-				"name": "Reading",
-				"colorCode": "#6a208f"
-			},
-			"type": {
-				"name": "Non-Fiction",
-				"colorCode": "#244c43"
-			},
-			"series": null,
-			"genres": [
-				{
-					"name": "Technology",
-					"colorCode": "rgb(55, 78, 146)"
-				}
-			],
-			"formats": [
-				{
-					"name": "Audiobook",
-					"colorCode": "#b300b3"
-				}
-			]
-		},
-		{
 			"bookId": 635,
 			"title": "The Ghost Brigades",
 			"subTitle": "",
@@ -56,9 +15,9 @@
 			"coverImageUrl": "https://i.postimg.cc/tJRnGPQx/scalzi-ghost-brigades.jpg",
 			"isAtLibrary": false,
 			"isPurchased": true,
-			"currentPage": 155,
+			"currentPage": 214,
 			"pageCount": 304,
-			"progress": 51,
+			"progress": 70,
 			"sortOrder": 4,
 			"status": {
 				"name": "Reading",
@@ -86,47 +45,43 @@
 			]
 		},
 		{
-			"bookId": 785,
-			"title": "The Thinking Machine",
-			"subTitle": "Jensen Huang, Nvidia, and the World's Most Coveted Microchip",
-			"fullTitle": "The Thinking Machine: Jensen Huang, Nvidia, and the World's Most Coveted Microchip",
-			"author": "Stephen Witt",
-			"link": "https://bookshop.org/p/books/the-thinking-machine-jensen-huang-nvidia-and-the-world-s-most-coveted-microchip-stephen-witt/3ba5cd43c3510415",
-			"dateStarted": "2026-12-08T00:00:00.000Z",
+			"bookId": 789,
+			"title": "Theo of Golden",
+			"subTitle": "",
+			"fullTitle": "Theo of Golden",
+			"author": "Allen Levi",
+			"link": "https://bookshop.org/p/books/theo-of-golden-a-novel-allen-levi/364df7ed18019f4e",
+			"dateStarted": "2026-12-19T00:00:00.000Z",
 			"dateCompleted": null,
 			"rating": 0,
 			"bookNotesUrl": "",
 			"thoughts": "",
-			"coverImageUrl": "https://i.postimg.cc/qqtQ8GSN/witt-thinking-machine.webp",
+			"coverImageUrl": "https://i.postimg.cc/TwSMt1DC/theo-of-golden.jpg",
 			"isAtLibrary": true,
 			"isPurchased": false,
-			"currentPage": 623,
-			"pageCount": 761,
-			"progress": 82,
-			"sortOrder": 4160,
+			"currentPage": 128,
+			"pageCount": 792,
+			"progress": 16,
+			"sortOrder": 1,
 			"status": {
 				"name": "Reading",
 				"colorCode": "#6a208f"
 			},
 			"type": {
-				"name": "Non-Fiction",
-				"colorCode": "#244c43"
+				"name": "Fiction",
+				"colorCode": "#1d3c8c"
 			},
 			"series": null,
 			"genres": [
 				{
-					"name": "Business & Economics",
-					"colorCode": "rgb(23, 126, 0)"
-				},
-				{
-					"name": "Technology",
-					"colorCode": "rgb(55, 78, 146)"
+					"name": "General Fiction",
+					"colorCode": "rgb(145, 104, 104)"
 				}
 			],
 			"formats": [
 				{
-					"name": "eBook",
-					"colorCode": "#2c5813"
+					"name": "Audiobook",
+					"colorCode": "#b300b3"
 				}
 			]
 		}
@@ -135,6 +90,92 @@
 		{
 			"year": 2026,
 			"books": [
+				{
+					"bookId": 733,
+					"title": "Hyperscale",
+					"subTitle": "The Ambition and Excess of Big Tech's Data Empires",
+					"fullTitle": "Hyperscale: The Ambition and Excess of Big Tech's Data Empires",
+					"author": "Paris Marx",
+					"link": "https://bookshop.org/p/books/hyperscale-the-ambition-and-excess-of-big-tech-s-data-empires-paris-marx/bef8c026f7d016e2",
+					"dateStarted": "2026-12-10T00:00:00.000Z",
+					"dateCompleted": "2026-12-18T00:00:00.000Z",
+					"rating": 4,
+					"bookNotesUrl": "",
+					"thoughts": "An in-depth look at where we are with data centers and the costs they bring. It's mostly a down note given where we are though he did talk about some better alternatives if we ever find the gumption to push harder for them and defeat the special interests.",
+					"coverImageUrl": "https://i.postimg.cc/TYp5g3kb/paris-marx-hyperscale.webp",
+					"isAtLibrary": false,
+					"isPurchased": false,
+					"currentPage": 418,
+					"pageCount": 418,
+					"progress": 100,
+					"sortOrder": 3980,
+					"status": {
+						"name": "Finished",
+						"colorCode": "#0e6532"
+					},
+					"type": {
+						"name": "Non-Fiction",
+						"colorCode": "#244c43"
+					},
+					"series": null,
+					"genres": [
+						{
+							"name": "Technology",
+							"colorCode": "rgb(55, 78, 146)"
+						}
+					],
+					"formats": [
+						{
+							"name": "Audiobook",
+							"colorCode": "#b300b3"
+						}
+					]
+				},
+				{
+					"bookId": 785,
+					"title": "The Thinking Machine",
+					"subTitle": "Jensen Huang, Nvidia, and the World's Most Coveted Microchip",
+					"fullTitle": "The Thinking Machine: Jensen Huang, Nvidia, and the World's Most Coveted Microchip",
+					"author": "Stephen Witt",
+					"link": "https://bookshop.org/p/books/the-thinking-machine-jensen-huang-nvidia-and-the-world-s-most-coveted-microchip-stephen-witt/3ba5cd43c3510415",
+					"dateStarted": "2026-12-08T00:00:00.000Z",
+					"dateCompleted": "2026-12-18T00:00:00.000Z",
+					"rating": 3,
+					"bookNotesUrl": "",
+					"thoughts": "An interesting look at Nvidia and Jensen Huang. I wonder how the book would've ended if the author had waited for the latest revelations to come out.",
+					"coverImageUrl": "https://i.postimg.cc/qqtQ8GSN/witt-thinking-machine.webp",
+					"isAtLibrary": true,
+					"isPurchased": false,
+					"currentPage": 761,
+					"pageCount": 761,
+					"progress": 100,
+					"sortOrder": 4160,
+					"status": {
+						"name": "Finished",
+						"colorCode": "#0e6532"
+					},
+					"type": {
+						"name": "Non-Fiction",
+						"colorCode": "#244c43"
+					},
+					"series": null,
+					"genres": [
+						{
+							"name": "Business & Economics",
+							"colorCode": "rgb(23, 126, 0)"
+						},
+						{
+							"name": "Technology",
+							"colorCode": "rgb(55, 78, 146)"
+						}
+					],
+					"formats": [
+						{
+							"name": "eBook",
+							"colorCode": "#2c5813"
+						}
+					]
+				},
 				{
 					"bookId": 634,
 					"title": "Old Man's War",
@@ -16731,6 +16772,47 @@
 	],
 	"toRead": [
 		{
+			"bookId": 790,
+			"title": "The Dragonriders of Pern",
+			"subTitle": "",
+			"fullTitle": "The Dragonriders of Pern",
+			"author": "Anne McCaffrey",
+			"link": "https://bookshop.org/p/books/the-dragonriders-of-pern-anne-mccaffrey/d1dfbb37781555f0",
+			"dateStarted": null,
+			"dateCompleted": null,
+			"rating": 0,
+			"bookNotesUrl": "",
+			"thoughts": "",
+			"coverImageUrl": "https://i.postimg.cc/bNLX5mkY/dragonriders-of-pern.jpg",
+			"isAtLibrary": false,
+			"isPurchased": true,
+			"currentPage": 1,
+			"pageCount": 1,
+			"progress": 100,
+			"sortOrder": 2,
+			"status": {
+				"name": "To Read",
+				"colorCode": "#313ca2"
+			},
+			"type": {
+				"name": "Fiction",
+				"colorCode": "#1d3c8c"
+			},
+			"series": null,
+			"genres": [
+				{
+					"name": "Fantasy",
+					"colorCode": "rgb(172, 152, 5)"
+				}
+			],
+			"formats": [
+				{
+					"name": "eBook",
+					"colorCode": "#2c5813"
+				}
+			]
+		},
+		{
 			"bookId": 636,
 			"title": "The Last Colony",
 			"subTitle": "",
@@ -30219,6 +30301,42 @@
 				{
 					"name": "Politics",
 					"colorCode": "rgb(130, 40, 40)"
+				}
+			],
+			"formats": []
+		},
+		{
+			"bookId": 791,
+			"title": "Knee-Deep in the '90s",
+			"subTitle": "The First-Person Shooters That Defined a Decade",
+			"fullTitle": "Knee-Deep in the '90s: The First-Person Shooters That Defined a Decade",
+			"author": "David L Craddock",
+			"link": "https://bookshop.org/p/books/knee-deep-in-the-90s-the-first-person-shooters-that-defined-a-decade-david-l-craddock/2724a0ea9381ee7b",
+			"dateStarted": null,
+			"dateCompleted": null,
+			"rating": 0,
+			"bookNotesUrl": "",
+			"thoughts": "",
+			"coverImageUrl": "",
+			"isAtLibrary": false,
+			"isPurchased": false,
+			"currentPage": 1,
+			"pageCount": 1,
+			"progress": 100,
+			"sortOrder": 4200,
+			"status": {
+				"name": "To Read",
+				"colorCode": "#313ca2"
+			},
+			"type": {
+				"name": "Non-Fiction",
+				"colorCode": "#244c43"
+			},
+			"series": null,
+			"genres": [
+				{
+					"name": "Technology",
+					"colorCode": "rgb(55, 78, 146)"
 				}
 			],
 			"formats": []
