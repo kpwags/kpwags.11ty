@@ -1,5 +1,95 @@
 [
 	{
+		"linkId": 1953,
+		"title": "The Players Keeping An Out-Of-Print Star Wars Card Game Alive",
+		"author": "Paul King",
+		"url": "https://aftermath.site/star-wars-customizable-card-game-world/",
+		"linkDate": "2026-12-20T00:00:00.000Z",
+		"category": {
+			"name": "Gaming",
+			"colorCode": "#275576"
+		},
+		"type": {
+			"name": "Link",
+			"colorCode": "#009b8f"
+		}
+	},
+	{
+		"linkId": 1954,
+		"title": "Affairs shattered Huang’s ‘cult of personality’ within Nvidia, current employees say",
+		"author": "Marisa Kabas",
+		"url": "https://www.thehandbasket.co/p/huang-nvidia-current-employees-cult-of-personality?utm_source=www.thehandbasket.co&utm_medium=newsletter&utm_campaign=affairs-shattered-huang-s-cult-of-personality-within-nvidia-current-employees-say",
+		"linkDate": "2026-12-20T00:00:00.000Z",
+		"category": {
+			"name": "Technology",
+			"colorCode": "#273fd2"
+		},
+		"type": {
+			"name": "Link",
+			"colorCode": "#009b8f"
+		}
+	},
+	{
+		"linkId": 1955,
+		"title": "Silicon Valley, is this your king?",
+		"author": "Elizabeth Lopatto",
+		"url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+		"linkDate": "2026-12-20T00:00:00.000Z",
+		"category": {
+			"name": "Politics",
+			"colorCode": "#8b642f"
+		},
+		"type": {
+			"name": "Link",
+			"colorCode": "#009b8f"
+		}
+	},
+	{
+		"linkId": 1956,
+		"title": "America needs more Buffett, less bitcoin",
+		"author": "The Economist",
+		"url": "https://www.economist.com/business/2026/12/09/america-needs-more-buffett-less-bitcoin",
+		"linkDate": "2026-12-20T00:00:00.000Z",
+		"category": {
+			"name": "Business & Finance",
+			"colorCode": "#0d5430"
+		},
+		"type": {
+			"name": "Link",
+			"colorCode": "#009b8f"
+		}
+	},
+	{
+		"linkId": 1957,
+		"title": "AI made me quit my developer career",
+		"author": "Francesco Schwarz",
+		"url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
+		"linkDate": "2026-12-20T00:00:00.000Z",
+		"category": {
+			"name": "AI",
+			"colorCode": "#7c2a00"
+		},
+		"type": {
+			"name": "Link",
+			"colorCode": "#009b8f"
+		}
+	},
+	{
+		"linkId": 1958,
+		"title": "The Real History Of Baseball Will Be Made Again",
+		"author": "Kathryn Xu",
+		"url": "https://defector.com/the-real-history-of-baseball-will-be-made-again",
+		"linkDate": "2026-12-20T00:00:00.000Z",
+		"category": {
+			"name": "Sports",
+			"colorCode": "#2d5f6f"
+		},
+		"type": {
+			"name": "Link",
+			"colorCode": "#009b8f"
+		}
+	},
+	{
 		"linkId": 1952,
 		"title": "Internet Friends",
 		"author": "xkcd",
