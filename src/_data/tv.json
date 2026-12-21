@@ -61,34 +61,6 @@
 			]
 		},
 		{
-			"televisionShowId": 120,
-			"title": "East of Eden",
-			"imdbLink": "https://www.imdb.com/title/tt21097264/",
-			"rating": 0,
-			"thoughts": "",
-			"coverImageUrl": "https://i.postimg.cc/sX4gTJz0/east-of-eden.webp",
-			"seasonEpisodeCount": 7,
-			"currentSeasonEpisode": 5,
-			"progress": 71,
-			"sortOrder": 5,
-			"status": {
-				"name": "Watching",
-				"colorCode": "#005c78"
-			},
-			"genres": [
-				{
-					"name": "Drama",
-					"colorCode": "#481180"
-				}
-			],
-			"services": [
-				{
-					"name": "Netflix",
-					"colorCode": "#c71212"
-				}
-			]
-		},
-		{
 			"televisionShowId": 68,
 			"title": "Ken Burns: The Vietnam War",
 			"imdbLink": "https://www.imdb.com/title/tt1877514/",
@@ -711,6 +683,34 @@
 			},
 			"genres": [],
 			"services": []
+		},
+		{
+			"televisionShowId": 120,
+			"title": "East of Eden",
+			"imdbLink": "https://www.imdb.com/title/tt21097264/",
+			"rating": 4,
+			"thoughts": "I liked this better than the book. Felt mostly true to the story and it made me consider a re-read of the novel.",
+			"coverImageUrl": "https://i.postimg.cc/sX4gTJz0/east-of-eden.webp",
+			"seasonEpisodeCount": 7,
+			"currentSeasonEpisode": 5,
+			"progress": 71,
+			"sortOrder": 5,
+			"status": {
+				"name": "Watched",
+				"colorCode": "#343aa8"
+			},
+			"genres": [
+				{
+					"name": "Drama",
+					"colorCode": "#481180"
+				}
+			],
+			"services": [
+				{
+					"name": "Netflix",
+					"colorCode": "#c71212"
+				}
+			]
 		},
 		{
 			"televisionShowId": 40,
