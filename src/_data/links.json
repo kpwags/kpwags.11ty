@@ -1,5 +1,35 @@
 [
 	{
+		"linkId": 1959,
+		"title": "Antti Niemi Lived The Hockey Dream",
+		"author": "Barry Petchesky",
+		"url": "https://defector.com/antti-niemi-lived-the-hockey-dream",
+		"linkDate": "2026-12-21T00:00:00.000Z",
+		"category": {
+			"name": "Sports",
+			"colorCode": "#2d5f6f"
+		},
+		"type": {
+			"name": "Link",
+			"colorCode": "#009b8f"
+		}
+	},
+	{
+		"linkId": 1960,
+		"title": "Under Cover Of Lockout Darkness, MLB Eliminates Pride Uniforms",
+		"author": "Kathryn Xu",
+		"url": "https://defector.com/under-cover-of-lockout-darkness-mlb-eliminates-pride-uniforms",
+		"linkDate": "2026-12-21T00:00:00.000Z",
+		"category": {
+			"name": "Sports",
+			"colorCode": "#2d5f6f"
+		},
+		"type": {
+			"name": "Link",
+			"colorCode": "#009b8f"
+		}
+	},
+	{
 		"linkId": 1953,
 		"title": "The Players Keeping An Out-Of-Print Star Wars Card Game Alive",
 		"author": "Paul King",

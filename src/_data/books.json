@@ -1,24 +1,24 @@
 {
 	"inProgress": [
 		{
-			"bookId": 635,
-			"title": "The Ghost Brigades",
+			"bookId": 790,
+			"title": "The Dragonriders of Pern",
 			"subTitle": "",
-			"fullTitle": "The Ghost Brigades",
-			"author": "John Scalzi",
-			"link": "https://bookshop.org/p/books/the-ghost-brigades-john-scalzi/7933eabbdf3fc015",
-			"dateStarted": "2026-12-04T00:00:00.000Z",
+			"fullTitle": "The Dragonriders of Pern",
+			"author": "Anne McCaffrey",
+			"link": "https://bookshop.org/p/books/the-dragonriders-of-pern-anne-mccaffrey/d1dfbb37781555f0",
+			"dateStarted": "2026-12-22T00:00:00.000Z",
 			"dateCompleted": null,
 			"rating": 0,
 			"bookNotesUrl": "",
 			"thoughts": "",
-			"coverImageUrl": "https://i.postimg.cc/tJRnGPQx/scalzi-ghost-brigades.jpg",
+			"coverImageUrl": "https://i.postimg.cc/bNLX5mkY/dragonriders-of-pern.jpg",
 			"isAtLibrary": false,
 			"isPurchased": true,
-			"currentPage": 214,
-			"pageCount": 304,
-			"progress": 70,
-			"sortOrder": 4,
+			"currentPage": 1,
+			"pageCount": 2940,
+			"progress": 1,
+			"sortOrder": 2,
 			"status": {
 				"name": "Reading",
 				"colorCode": "#6a208f"
@@ -27,20 +27,17 @@
 				"name": "Fiction",
 				"colorCode": "#1d3c8c"
 			},
-			"series": {
-				"name": "Old Man's War",
-				"colorCode": "rgb(3, 93, 88)"
-			},
+			"series": null,
 			"genres": [
 				{
-					"name": "Science Fiction",
-					"colorCode": "rgb(102, 119, 2)"
+					"name": "Fantasy",
+					"colorCode": "rgb(172, 152, 5)"
 				}
 			],
 			"formats": [
 				{
-					"name": "Paperback",
-					"colorCode": "#cd6a29"
+					"name": "eBook",
+					"colorCode": "#2c5813"
 				}
 			]
 		},
@@ -59,9 +56,9 @@
 			"coverImageUrl": "https://i.postimg.cc/TwSMt1DC/theo-of-golden.jpg",
 			"isAtLibrary": true,
 			"isPurchased": false,
-			"currentPage": 241,
+			"currentPage": 297,
 			"pageCount": 792,
-			"progress": 30,
+			"progress": 38,
 			"sortOrder": 1,
 			"status": {
 				"name": "Reading",
@@ -90,6 +87,50 @@
 		{
 			"year": 2026,
 			"books": [
+				{
+					"bookId": 635,
+					"title": "The Ghost Brigades",
+					"subTitle": "",
+					"fullTitle": "The Ghost Brigades",
+					"author": "John Scalzi",
+					"link": "https://bookshop.org/p/books/the-ghost-brigades-john-scalzi/7933eabbdf3fc015",
+					"dateStarted": "2026-12-04T00:00:00.000Z",
+					"dateCompleted": "2026-12-21T00:00:00.000Z",
+					"rating": 4,
+					"bookNotesUrl": "",
+					"thoughts": "Another enjoyable story with a good amount of suspense and action.",
+					"coverImageUrl": "https://i.postimg.cc/tJRnGPQx/scalzi-ghost-brigades.jpg",
+					"isAtLibrary": false,
+					"isPurchased": true,
+					"currentPage": 304,
+					"pageCount": 304,
+					"progress": 100,
+					"sortOrder": 4,
+					"status": {
+						"name": "Finished",
+						"colorCode": "#0e6532"
+					},
+					"type": {
+						"name": "Fiction",
+						"colorCode": "#1d3c8c"
+					},
+					"series": {
+						"name": "Old Man's War",
+						"colorCode": "rgb(3, 93, 88)"
+					},
+					"genres": [
+						{
+							"name": "Science Fiction",
+							"colorCode": "rgb(102, 119, 2)"
+						}
+					],
+					"formats": [
+						{
+							"name": "Paperback",
+							"colorCode": "#cd6a29"
+						}
+					]
+				},
 				{
 					"bookId": 733,
 					"title": "Hyperscale",
@@ -16771,47 +16812,6 @@
 		}
 	],
 	"toRead": [
-		{
-			"bookId": 790,
-			"title": "The Dragonriders of Pern",
-			"subTitle": "",
-			"fullTitle": "The Dragonriders of Pern",
-			"author": "Anne McCaffrey",
-			"link": "https://bookshop.org/p/books/the-dragonriders-of-pern-anne-mccaffrey/d1dfbb37781555f0",
-			"dateStarted": null,
-			"dateCompleted": null,
-			"rating": 0,
-			"bookNotesUrl": "",
-			"thoughts": "",
-			"coverImageUrl": "https://i.postimg.cc/bNLX5mkY/dragonriders-of-pern.jpg",
-			"isAtLibrary": false,
-			"isPurchased": true,
-			"currentPage": 1,
-			"pageCount": 1,
-			"progress": 100,
-			"sortOrder": 2,
-			"status": {
-				"name": "To Read",
-				"colorCode": "#313ca2"
-			},
-			"type": {
-				"name": "Fiction",
-				"colorCode": "#1d3c8c"
-			},
-			"series": null,
-			"genres": [
-				{
-					"name": "Fantasy",
-					"colorCode": "rgb(172, 152, 5)"
-				}
-			],
-			"formats": [
-				{
-					"name": "eBook",
-					"colorCode": "#2c5813"
-				}
-			]
-		},
 		{
 			"bookId": 636,
 			"title": "The Last Colony",
