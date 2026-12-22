@@ -17,7 +17,7 @@
 			"isPurchased": true,
 			"currentPage": 1,
 			"pageCount": 2940,
-			"progress": 1,
+			"progress": 0,
 			"sortOrder": 2,
 			"status": {
 				"name": "Reading",
@@ -141,7 +141,7 @@
 					"dateStarted": "2026-12-10T00:00:00.000Z",
 					"dateCompleted": "2026-12-18T00:00:00.000Z",
 					"rating": 4,
-					"bookNotesUrl": "",
+					"bookNotesUrl": "paris-marx-hyperscale",
 					"thoughts": "An in-depth look at where we are with data centers and the costs they bring. It's mostly a down note given where we are though he did talk about some better alternatives if we ever find the gumption to push harder for them and defeat the special interests.",
 					"coverImageUrl": "https://i.postimg.cc/TYp5g3kb/paris-marx-hyperscale.webp",
 					"isAtLibrary": false,
