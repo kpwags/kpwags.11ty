@@ -1,5 +1,155 @@
 [
 	{
+		"linkId": 1961,
+		"title": "How Do We Get New York City Drivers Out Of Their Humongous Cars?",
+		"author": "Lucy Bloom",
+		"url": "https://defector.com/how-do-we-get-new-york-city-drivers-out-of-their-humongous-cars",
+		"linkDate": "2026-12-22T00:00:00.000Z",
+		"category": {
+			"name": "Everything Else",
+			"colorCode": "#921e14"
+		},
+		"type": {
+			"name": "Link",
+			"colorCode": "#009b8f"
+		}
+	},
+	{
+		"linkId": 1962,
+		"title": "‘GTA VI’ Was Made For Couples",
+		"author": "John Semley",
+		"url": "https://defector.com/gta-vi-was-made-for-couples",
+		"linkDate": "2026-12-22T00:00:00.000Z",
+		"category": {
+			"name": "Gaming",
+			"colorCode": "#275576"
+		},
+		"type": {
+			"name": "Link",
+			"colorCode": "#009b8f"
+		}
+	},
+	{
+		"linkId": 1963,
+		"title": "Teen mass murderer’s ChatGPT messages show depths of AI company’s hostility to humanity",
+		"author": "Marisa Kabas",
+		"url": "https://www.thehandbasket.co/p/new-post-f2214aaafbb92831",
+		"linkDate": "2026-12-22T00:00:00.000Z",
+		"category": {
+			"name": "AI",
+			"colorCode": "#7c2a00"
+		},
+		"type": {
+			"name": "Link",
+			"colorCode": "#009b8f"
+		}
+	},
+	{
+		"linkId": 1964,
+		"title": "Attention (Really) Is All You Need",
+		"author": "Nick Alexander",
+		"url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+		"linkDate": "2026-12-22T00:00:00.000Z",
+		"category": {
+			"name": "Everything Else",
+			"colorCode": "#921e14"
+		},
+		"type": {
+			"name": "Link",
+			"colorCode": "#009b8f"
+		}
+	},
+	{
+		"linkId": 1965,
+		"title": "‘No One Can Hack Microfilm:’ Kodak Resurrects 500-Year Analog Archival Format Amid AI Threat",
+		"author": "Jason Koebler",
+		"url": "https://www.404media.co/no-one-can-hack-microfilm-kodak-resurrects-500-year-analog-archival-format-amid-ai-threat/",
+		"linkDate": "2026-12-22T00:00:00.000Z",
+		"category": {
+			"name": "Technology",
+			"colorCode": "#273fd2"
+		},
+		"type": {
+			"name": "Link",
+			"colorCode": "#009b8f"
+		}
+	},
+	{
+		"linkId": 1966,
+		"title": "Whoops We All Relied on Microsoft and Got Burned Again",
+		"author": "Mat Duggan",
+		"url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+		"linkDate": "2026-12-22T00:00:00.000Z",
+		"category": {
+			"name": "Technology",
+			"colorCode": "#273fd2"
+		},
+		"type": {
+			"name": "Link",
+			"colorCode": "#009b8f"
+		}
+	},
+	{
+		"linkId": 1967,
+		"title": "Your Tools are Hiding npm Audits from You",
+		"author": "Zach Leatherman",
+		"url": "https://www.zachleat.com/web/npm-audit-report/",
+		"linkDate": "2026-12-22T00:00:00.000Z",
+		"category": {
+			"name": "General Development",
+			"colorCode": "#4a468a"
+		},
+		"type": {
+			"name": "Link",
+			"colorCode": "#009b8f"
+		}
+	},
+	{
+		"linkId": 1968,
+		"title": "Stop treating .NET upgrades as projects",
+		"author": "Peter Smulovics",
+		"url": "https://dotneteers.net/stop-treating-net-upgrades-as-projects/",
+		"linkDate": "2026-12-22T00:00:00.000Z",
+		"category": {
+			"name": ".NET",
+			"colorCode": "#5725a0"
+		},
+		"type": {
+			"name": "Link",
+			"colorCode": "#009b8f"
+		}
+	},
+	{
+		"linkId": 1969,
+		"title": "When You Work with AI, You’re a Middle Manager.",
+		"author": "Brent Ozar",
+		"url": "https://www.brentozar.com/archive/2026/10/when-you-work-with-ai-youre-a-middle-manager/",
+		"linkDate": "2026-12-22T00:00:00.000Z",
+		"category": {
+			"name": "AI",
+			"colorCode": "#7c2a00"
+		},
+		"type": {
+			"name": "Link",
+			"colorCode": "#009b8f"
+		}
+	},
+	{
+		"linkId": 1970,
+		"title": "A sustainable web career, for when all this blows over",
+		"author": "David Bushell",
+		"url": "https://dbushell.com/2026/10/07/sustainable-web-career/",
+		"linkDate": "2026-12-22T00:00:00.000Z",
+		"category": {
+			"name": "Web Development",
+			"colorCode": "#27681b"
+		},
+		"type": {
+			"name": "Link",
+			"colorCode": "#009b8f"
+		}
+	},
+	{
 		"linkId": 1959,
 		"title": "Antti Niemi Lived The Hockey Dream",
 		"author": "Barry Petchesky",
