@@ -1,27 +1,11 @@
 [
 	{
-		"roaster": "Huckleberry Roasters",
-		"blend": "Flores Belas",
+		"roaster": "Small Planes Coffee",
+		"blend": "Colonnade",
 		"roast": "Medium",
-		"location": "Denver, CO",
-		"link": "https://www.huckleberryroasters.com/shop/products/flores-belas?Size=12+OZ",
-		"date": "2026-09-14"
-	},
-	{
-		"roaster": "Broadsheet Coffee Roasters",
-		"blend": "Line Street",
-		"roast": "Medium",
-		"location": "Cambridge, MA",
-		"link": "",
-		"date": "2026-08-18"
-	},
-	{
-		"roaster": "Atomic Coffee Roasters",
-		"blend": "Rocketeer",
-		"roast": "Medium Dark",
-		"location": "Peabody, MA",
-		"link": "https://atomicroastery.com/products/rocketeer",
-		"date": "2026-08-04"
+		"location": "Washington D.C.",
+		"link": "https://smallplanescoffee.com/products/colonnade",
+		"date": "2026-12-23"
 	},
 	{
 		"roaster": "JoeCoffee",
@@ -29,15 +13,31 @@
 		"roast": "Medium",
 		"location": "Queens, NY",
 		"link": "https://joecoffeecompany.com/products/amsterdam?variant=51107860906277",
-		"date": "2026-07-27"
+		"date": "2026-12-16"
 	},
 	{
-		"roaster": "Small Planes Coffee",
-		"blend": "Gateway",
+		"roaster": "Caffe Vita",
+		"blend": "Nor'wester",
+		"roast": "Light",
+		"location": "Seattle, WA",
+		"link": "https://www.caffevita.com/products/norwester-blend",
+		"date": "2026-12-08"
+	},
+	{
+		"roaster": "PERC Coffee Roasters",
+		"blend": "Brazil Legender",
 		"roast": "Medium",
-		"location": "Washington D.C.",
-		"link": "https://smallplanescoffee.com/products/gateway",
+		"location": "Savannah, GA",
+		"link": "https://perccoffee.com/products/brazil?variant=44056980554042",
+		"date": "2026-12-01"
+	},
+	{
+		"roaster": "Buunni Coffee",
+		"blend": "Tizita Blend",
+		"roast": "Medium-Light",
+		"location": "New York, NY",
+		"link": "https://www.buunnicoffee.com/",
 		"thoughts": "",
-		"date": "2026-07-20"
+		"date": "2026-11-22"
 	}	
 ]
