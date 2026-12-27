@@ -7,6 +7,7 @@
 		{ "name": "The Arkells", "count": 2 },
 		{ "name": "Brian Fallon", "count": 2 },
 		{ "name": "Emily Wolfe", "count": 2 },
+		{ "name": "The Eric Mintel Quartet", "count": 2 },
 		{ "name": "Jeff Rosenstock", "count": 2 },
 		{ "name": "Lucero", "count": 2 },
 		{ "name": "Mercy Union", "count": 2 },
@@ -27,7 +28,6 @@
 		{ "name": "Collective Soul", "count": 1 },
 		{ "name": "Crossed Keys", "count": 1 },
 		{ "name": "The Ergs", "count": 1 },
-		{ "name": "The Eric Mintel Quartet", "count": 1 },
 		{ "name": "Finger Eleven", "count": 1 },
 		{ "name": "Five Hundred Bucks", "count": 1 },
 		{ "name": "The Flatliners", "count": 1 },
@@ -76,6 +76,13 @@
 		{ "name": "Weezer", "count": 1 }
 	],
 	"events": [
+		{
+			"headliner": ["The Eric Mintel Quartet"],
+			"openers": [],
+			"location": "118 North",
+			"city": "Wayne, PA",
+			"date": "2026-12-23"
+		},
 		{
 			"headliner": ["Dave Hause and the Mermaid"],
 			"openers": ["Beach Rats", "Outside the Box"],
