@@ -1,7 +1,7 @@
 import { config } from './config.js';
-import { readUserInput, readUserInputInteger, readUserInputTags } from './input-capture.js';
+import { readUserInput, readUserInputTags } from './input-capture.js';
 import { writeHeader, writeSuccess } from './writer.js';
-import { formatDate, getDate, isDateBetween } from './../shared/date.js';
+import {  getDate, isDateBetween } from './../shared/date.js';
 import { Api } from './api.js';
 import { writeContentToFile } from './fileWriter.js';
 import { getOutputDirectory, getFilenamePrefix } from './lib.js';

@@ -42,10 +42,15 @@ export const readUserInput = async (prompt, defaultValue = '') => {
 	return response;
 };
 
-export const readUserInputInteger = async (prompt) => {
+export const readUserInputInteger = async (prompt, defaultValue = null) => {
 	const response = await readInput(prompt);
 
-	const value = parseInt(response);
+	let value;
+	if (response.trim() === '' && defaultValue !== null) {
+		value = defaultValue;
+	} else {
+		value = parseInt(response);
+	}
 
 	if (Number.isNaN(value))
 	{
