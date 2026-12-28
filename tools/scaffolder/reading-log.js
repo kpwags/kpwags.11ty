@@ -1,5 +1,5 @@
 import { config } from './config.js';
-import { readUserInput, readUserInputInteger, readUserInputTags } from './input-capture.js';
+import { readUserInput, readUserInputInteger } from './input-capture.js';
 import { getDate, getLongDate } from './../shared/date.js';
 import { Api } from './api.js';
 import { writeHeader, writeSuccess } from './writer.js';
